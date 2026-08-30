@@ -1,0 +1,8 @@
+# Core (OpenAI backend: auditforecast.py)
+openai-agents>=0.13.4
+openai>=2.30.0
+pydantic>=2.12.5
+
+# Optional (Gemini/ADK backend: auditforecast_gemini.py)
+google-adk>=1.31.1
+google-genai>=1.73.1
